@@ -150,7 +150,7 @@
 
       $(imagesCollection).each(function(i) {
         if ($(activeImage).attr("src") === $(this).attr("src")) {
-          index = i -1;
+          index = i - 1; // Recule d'une image avec -1
         }
       });
       next =
@@ -189,7 +189,7 @@
 
       $(imagesCollection).each(function(i) {
         if ($(activeImage).attr("src") === $(this).attr("src")) {
-          index = i +1;
+          index = i + 1; // Avance d'une image avec +1
         }
       });
       next = imagesCollection[index] || imagesCollection[0];
@@ -239,8 +239,8 @@
       if ($(this).hasClass("active-tag")) {
         return;
       }
-      $(".active-tag").removeClass("active active-tag");
-      $(this).addClass("active-tag");
+      $(".nav-link").removeClass("active active-tag"); // Retire active et active-tag de tous les filtres
+      $(this).addClass("active active-tag"); // Ajoute active et active-tag pour appliquer la couleur dorée
 
       var tag = $(this).data("images-toggle");
 

@@ -239,8 +239,8 @@
       if ($(this).hasClass("active-tag")) {
         return;
       }
-      $(".nav-link").removeClass("active active-tag"); // Retire active et active-tag de tous les filtres
-      $(this).addClass("active active-tag"); // Ajoute active et active-tag pour appliquer la couleur dorée
+      $(".active-tag").removeClass("active active-tag");
+      $(this).addClass("active-tag active");
 
       var tag = $(this).data("images-toggle");
 

@@ -240,7 +240,7 @@
         return;
       }
       $(".active-tag").removeClass("active active-tag");
-      $(this).addClass("active-tag active");
+      $(this).addClass("active-tag active"); // ajoute active
 
       var tag = $(this).data("images-toggle");
 
